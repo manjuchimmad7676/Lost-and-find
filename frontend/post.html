@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post an item | Lost and Found</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="post">
+<main><h1>Post an item</h1><form id="post" class="form">
+<label>What happened?<select name="kind"><option value="found">I found something</option><option value="lost">I lost something</option></select></label>
+<label>Item<input name="title" required minlength="2" maxlength="100"></label>
+<label>Description<textarea name="description" required minlength="3" maxlength="1000" rows="3"></textarea></label>
+<label>Place<input name="place" required minlength="2" maxlength="150"></label>
+<label>Your name<input name="name" required minlength="2"></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Phone<input name="phone" type="tel" required pattern="\+?[0-9 \-]{7,18}"></label>
+<label>Photo (under 5 MB)<input name="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<p>Your name, email and phone are shown on the item's page.</p>
+<button class="btn">Post item</button><p id="msg" role="status"></p></form></main>
+<script src="app.js"></script></body></html>
